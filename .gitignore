@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.venv-marker/
+
+# Local and generated files
+desktop.ini
+datasets/
+document/
+outputs/
+remaining_test_files.txt
+
+# IDE
+.vscode/
+# Frontend generated files
+node_modules/
+dist/
+build/
+
+# Local secrets
+secrets.toml

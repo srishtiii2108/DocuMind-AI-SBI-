@@ -1,0 +1,15 @@
+
+PyMuPDF
+pdfplumber
+pandas
+numpy
+pydantic
+fastapi
+uvicorn
+streamlit
+python-multipart
+openpyxl
+pytest
+pytesseract
+Pillow
+opencv-python-headless
